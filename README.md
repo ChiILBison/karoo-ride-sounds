@@ -6,6 +6,10 @@ Ride Sounds is a free-for-personal-use beta extension that plays speaker-tuned c
 
 [Download Ride Sounds 1.0.0 beta 1 for Karoo 2 and Karoo 3](https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.1/Ride-Sounds-1.0.0-beta.1-Karoo2-Karoo3.zip)
 
+**[Help fund Bison or Bust! on Venmo → @ObstinacyCC](https://venmo.com/u/ObstinacyCC)**
+
+Ride Sounds is free. If you’d like to say thanks, all contributions go toward [Bison or Bust!](https://www.obstinacy.cc/), our annual National Bison Day ride to see a wild herd of bison near Chicago. Contributions are optional, aren’t tax-deductible, and don’t buy app features.
+
 Share this page or the official link above. Do not mirror or send copies of the application. The source code is privately maintained and is not included in this repository or download.
 
 Official ZIP SHA-256: `3554ebb5d305f458a41c64f211de3fd6c9033abff634956fad4589d93890afd4`

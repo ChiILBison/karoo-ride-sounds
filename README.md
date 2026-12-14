@@ -4,7 +4,7 @@ Ride Sounds is a free-for-personal-use beta extension that plays speaker-tuned c
 
 ## Download the official build
 
-[Download Ride Sounds 1.0.0 beta 1 for Karoo 2 and Karoo 3](https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.1/Ride-Sounds-1.0.0-beta.1-Karoo2-Karoo3.zip)
+[Download Ride Sounds 1.0.0 beta 2 for Karoo 2 and Karoo 3](https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.2/Ride-Sounds-1.0.0-beta.2-Karoo2-Karoo3.zip)
 
 **[Help fund Bison or Bust! on Venmo → @ObstinacyCC](https://venmo.com/u/ObstinacyCC)**
 
@@ -12,13 +12,15 @@ Ride Sounds is free. If you’d like to say thanks, all contributions go toward 
 
 Share this page or the official link above. Do not mirror or send copies of the application. The source code is privately maintained and is not included in this repository or download.
 
-Official ZIP SHA-256: `3554ebb5d305f458a41c64f211de3fd6c9033abff634956fad4589d93890afd4`
+Official ZIP SHA-256: `439f387a63e0f680010d46f656e96e48e9917e5619e30c2ad8a5adc33737a081`
 
-Official APK SHA-256: `a6c07af0b1a607dc96fd300d2aba8c3e018ed8abb8dc5ac9f789ad3fff59dbe1`
+Official APK SHA-256: `27a281bd4209cbdd7b025c79d1ea32da6e00bbeebe1549ab714f30a0df1b8036`
 
 Official APK signing-certificate SHA-256: `02a7b16b6c87afd4c47d5cf7f65270f364180e7b4c738056af19f837c27be681`
 
-The October 30 hotfix corrects a remaining duplicate Rush on the second progress update and prevents selection changes or feed recovery from treating an ongoing segment as a new start. Pending approaches are tracked separately for overlapping segments. The zero-elapsed start fallback remains available when no approach was received; late-selected ongoing segments do not get a false start cue. The October 28 Ride Start repair is retained. The signed build passed 246 unit-test executions, including two captured device traces and synthetic overlap/recovery regressions, and is installed on a Karoo 3. Real-ride timing confirmation of this update remains pending.
+**Beta 2** adds support for the audited Ki2 16.0 release, fixing the compatibility check that disabled the Di2 hood-button listener after a Ki2 update. It also adds 36 built-in Invincible tempos, **75–110 rpm**, with a saved target-cadence setting defaulting to **92 rpm**. Earlier segment-handoff and Ride Start fixes are retained. [Read the release notes](RELEASE-NOTES-1.0.0-beta.2.md).
+
+The signed build passed **260 unit-test executions** and on-device cadence-entry/save tests. Installation, retained settings, and the background Ki2 connection were verified on a Karoo 3. Physical hood-button sound and ride verification of this update remain pending; automated tests do not establish audible success.
 
 Built-in cue names: **Ride Start, Pause, Rush, Invincible, Cha-ching, Level-up, Completion, Climb, Bunnyhop, Blast, End, Extra, and Enter.**
 
@@ -26,7 +28,7 @@ Built-in cue names: **Ride Start, Pause, Rush, Invincible, Cha-ching, Level-up, 
 
 - Karoo 3 behavior is inherited from the validated personal build and covered by automated regression tests.
 - Karoo 2 installation is expected to work because the app supports Android 6 and later, but this public edition remains **beta** until a physical Karoo 2 ride test confirms event delivery and speaker behavior.
-- The private Hammerhead Binder connection and Ki2 15.0 integration are **experimental**.
+- The private Hammerhead Binder connection and Ki2 15.0 / 16.0 integration are **experimental**. Only audited publisher builds are accepted; unknown or modified Ki2 builds leave button sounds disabled with an explanation in the app.
 
 ## Easiest installation
 
@@ -38,6 +40,16 @@ Built-in cue names: **Ride Start, Pause, Rush, Invincible, Cha-ching, Level-up, 
 6. When finished, turn USB debugging off again.
 
 The installer never removes another app. If Android reports a signature conflict, read the message and stop; uninstalling an older package would erase that package's settings and must be a deliberate manual choice.
+
+**Updating from beta 1:** install beta 2 over the existing app using the installer. Do not uninstall or clear app data. Existing preferences and button assignments are preserved.
+
+## Invincible cadence
+
+- Enter a whole number from **75 to 110 rpm** under **Invincible target cadence**, then tap **Save cadence**. The default is **92 rpm**.
+- Each number selects a pitch-preserving version of the built-in melody, with one musical beat per full pedal revolution. This is your chosen pacing target, not automatic cadence tracking or a calculation of your optimal cadence.
+- Use **Preview Invincible** to hear it. A change during a segment applies to the next preview or segment; music already playing keeps its tempo.
+- Duration remains independent: **11 seconds on every live segment**, or looping only on segments expected to last **under three minutes**, capped at three minutes.
+- User sound files keep their recorded tempo. Other built-in cues are unchanged.
 
 ## User soundpack
 

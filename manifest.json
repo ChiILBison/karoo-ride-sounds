@@ -1,0 +1,11 @@
+{
+  "label": "Ride Sounds (Beta)",
+  "packageName": "app.ridesounds.karoo",
+  "latestApkUrl": "https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.3/Ride-Sounds-1.0.0-beta.3.apk",
+  "latestVersion": "1.0.0-beta.3",
+  "latestVersionCode": 3,
+  "developer": "ChiILBison",
+  "description": "Free-for-personal-use beta extension with speaker-tuned ride-event sounds, selectable Invincible cadence, and one optional user soundpack.",
+  "releaseNotes": "Adds Karoo-native update discovery. Install beta 3 once over beta 1 or 2 to enable the feed, then check Ride Sounds in Extensions while online. Updates require your confirmation. Retains Ki2 15/16 support, cadence 75–110 rpm (default 92), existing sounds, settings and segment behavior. Karoo 2 update UI remains unverified.",
+  "tags": ["entertainment"]
+}

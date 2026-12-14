@@ -4,7 +4,9 @@ Ride Sounds is a free-for-personal-use beta extension that plays speaker-tuned c
 
 ## Download the official build
 
-[Download Ride Sounds 1.0.0 beta 2 for Karoo 2 and Karoo 3](https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.2/Ride-Sounds-1.0.0-beta.2-Karoo2-Karoo3.zip)
+[Download Ride Sounds 1.0.0 beta 3 for Karoo 2 and Karoo 3](https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.3/Ride-Sounds-1.0.0-beta.3-Karoo2-Karoo3.zip)
+
+[Direct signed APK for the newer Karoo's Companion app](https://github.com/ChiILBison/karoo-ride-sounds/releases/download/v1.0.0-beta.3/Ride-Sounds-1.0.0-beta.3.apk) · [Release notes](RELEASE-NOTES-1.0.0-beta.3.md)
 
 **[Help fund Bison or Bust! on Venmo → @ObstinacyCC](https://venmo.com/u/ObstinacyCC)**
 
@@ -12,15 +14,15 @@ Ride Sounds is free. If you’d like to say thanks, all contributions go toward 
 
 Share this page or the official link above. Do not mirror or send copies of the application. The source code is privately maintained and is not included in this repository or download.
 
-Official ZIP SHA-256: `439f387a63e0f680010d46f656e96e48e9917e5619e30c2ad8a5adc33737a081`
+Official ZIP SHA-256: `b7831ff57c5e9fdf5a7b8dbc8576077730fb1c6976f15df068cecf57b274853a`
 
-Official APK SHA-256: `27a281bd4209cbdd7b025c79d1ea32da6e00bbeebe1549ab714f30a0df1b8036`
+Official APK SHA-256: `c60a895087da2fd68e42ce53476d03203be7dfe398f032ca0a39a8d0a9d273a0`
 
 Official APK signing-certificate SHA-256: `02a7b16b6c87afd4c47d5cf7f65270f364180e7b4c738056af19f837c27be681`
 
-**Beta 2** adds support for the audited Ki2 16.0 release, fixing the compatibility check that disabled the Di2 hood-button listener after a Ki2 update. It also adds 36 built-in Invincible tempos, **75–110 rpm**, with a saved target-cadence setting defaulting to **92 rpm**. Earlier segment-handoff and Ride Start fixes are retained. [Read the release notes](RELEASE-NOTES-1.0.0-beta.2.md).
+**Beta 3** adds Karoo-native update discovery and direct APK downloads. It retains beta 2's audited Ki2 16.0 support and 36 built-in Invincible tempos, **75–110 rpm**, default **92 rpm**, along with the earlier segment-handoff and Ride Start fixes.
 
-The signed build passed **260 unit-test executions** and on-device cadence-entry/save tests. Installation, retained settings, and the background Ki2 connection were verified on a Karoo 3. Physical hood-button sound and ride verification of this update remain pending; automated tests do not establish audible success.
+The beta 3 build passed **268 unit-test executions**, including update-feed contract checks, and its compiled update metadata and production signature were verified. Beta 2's cadence-entry/save behavior, retained settings, and background Ki2 connection were previously verified on a Karoo 3. Physical hood-button sound and ride acceptance remain pending; automated tests do not establish audible success.
 
 Built-in cue names: **Ride Start, Pause, Rush, Invincible, Cha-ching, Level-up, Completion, Climb, Bunnyhop, Blast, End, Extra, and Enter.**
 
@@ -41,7 +43,13 @@ Built-in cue names: **Ride Start, Pause, Rush, Invincible, Cha-ching, Level-up, 
 
 The installer never removes another app. If Android reports a signature conflict, read the message and stop; uninstalling an older package would erase that package's settings and must be a deliberate manual choice.
 
-**Updating from beta 1:** install beta 2 over the existing app using the installer. Do not uninstall or clear app data. Existing preferences and button assignments are preserved.
+## Updating Ride Sounds
+
+- **Beta 1 and beta 2 need one manual upgrade to beta 3 or later** to enable the native update-feed connection. Install over the existing app; do not uninstall or clear data. Preferences and button assignments are preserved.
+- Once upgraded, connect the Karoo to the internet and open **Extensions → Ride Sounds** to check its app details for an offered update. Confirm installation when offered.
+- Karoo controls when updates are checked and displayed. This is not a promise of an immediate pop-up after publication, and Ride Sounds does not silently install updates or run a custom background updater.
+- Karoo 2's native update screen is unverified; use the USB installer if it does not offer an update.
+- The stable application feed is [manifest.json](manifest.json). This integration does not enroll Ride Sounds in SRAM's public Extension Library catalog or claim SRAM approval.
 
 ## Invincible cadence
 

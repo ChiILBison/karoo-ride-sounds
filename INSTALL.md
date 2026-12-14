@@ -29,6 +29,14 @@ The installer checks the included SHA-256 checksum, confirms that one authorized
 4. Return to **Developer options** and turn **USB debugging off** unless you still need it.
 5. On a shared computer, use **Revoke USB debugging authorizations** on the Karoo.
 
+## Future updates (beta 3 and later)
+
+- Beta 1 and beta 2 need one manual installation of beta 3 or later to enable update discovery. Install over the existing app; do not uninstall or clear data.
+- Connect the Karoo to the internet, open **Extensions → Ride Sounds**, and check the app details for an available update. Confirm the update when offered.
+- The updater is provided by Karoo. Ride Sounds does not run a background download service or silently install software. Update-check timing is controlled by Karoo, not this app.
+- On a newer Karoo, the release's direct **APK link** can also be shared to the Hammerhead Companion app for installation; do not share the ZIP as an APK. See [Hammerhead's sideloading instructions](https://support.hammerhead.io/hc/en-us/articles/31576497036827-Companion-App-Sideloading).
+- Karoo 2's update interface is unverified. If no update is offered, use the USB installer above.
+
 ## If installation stops
 
 - **Checksum failed:** delete the download and download the release ZIP again.
